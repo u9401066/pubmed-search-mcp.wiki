@@ -372,6 +372,8 @@ flowchart TD
 
 ## Session 與 HTTP API
 
+![Session cache and auxiliary HTTP API workflow](https://raw.githubusercontent.com/u9401066/pubmed-search-mcp/master/docs/images/session-cache-and-http-api.svg)
+
 ```mermaid
 flowchart LR
   StdIO[stdio client<br/>VS Code / Claude Desktop]

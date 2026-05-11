@@ -17,6 +17,8 @@ This document answers seven operational questions for each source:
 
 ## Contract Semantics
 
+![Source contracts and provenance map](https://raw.githubusercontent.com/u9401066/pubmed-search-mcp/master/docs/images/source-contracts-provenance-map.svg)
+
 | Term | Meaning in this repo |
 | ---- | -------------------- |
 | Direct provenance | The API is the primary host or canonical service for the returned object type. |
