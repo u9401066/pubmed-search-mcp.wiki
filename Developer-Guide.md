@@ -11,6 +11,8 @@ Read this with [Architecture](Architecture), [AGENTS.md](https://github.com/u940
 
 PubMed Search MCP is a Python MCP server with Domain-Driven Design boundaries:
 
+![DDD and runtime boundaries](https://raw.githubusercontent.com/u9401066/pubmed-search-mcp/master/docs/images/ddd-runtime-boundaries.svg)
+
 ```text
 presentation -> application -> domain
                   application -> infrastructure
@@ -147,6 +149,8 @@ Pipeline changes should consider:
 - packaged tutorial copies
 
 ## Documentation System
+
+![Documentation publishing flow](https://raw.githubusercontent.com/u9401066/pubmed-search-mcp/master/docs/images/docs-publishing-flow.svg)
 
 Canonical Markdown sources remain in the repository. The static site embeds generated copies so GitHub Pages can serve the docs without a backend.
 
