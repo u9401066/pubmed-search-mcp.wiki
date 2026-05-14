@@ -13,7 +13,7 @@ PubMed Search MCP 是一個以 Domain-Driven Design 為核心的 MCP 伺服器�
 
 - `unified_search`: 唯一的文字文獻搜尋入口
 - `get_fulltext`: 唯一的公開全文入口
-- `parse_pico`, `generate_search_queries`, `analyze_search_query`: 查詢智能層
+- `parse_pico`, `generate_search_queries`, `analyze_search_query`: query intelligence; `parse_pico` validates agent-provided P/I/C/O and returns a runnable PICO pipeline.
 - `find_related_articles`, `find_citing_articles`, `get_article_references`, `build_citation_tree`: 探索層
 
 ## 產品視角
@@ -22,7 +22,7 @@ PubMed Search MCP 是一個以 Domain-Driven Design 為核心的 MCP 伺服器�
 
 | 使用者 / 情境 | 他想完成什麼 | 典型入口 |
 | --- | --- | --- |
-| 臨床工作者 | 快速回答臨床問題、比較治療、追研究證據 | `parse_pico` → `generate_search_queries` → `unified_search` |
+| 臨床工作者 | 快速回答臨床問題、比較治療、追研究證據 | Agent P/I/C/O -> `parse_pico` -> `unified_search(template:pico)` |
 | 研究者 / 學生 | 找代表性文獻、讀全文、追引用脈絡、匯出引用 | `unified_search`, `get_fulltext`, `find_citing_articles`, `prepare_export` |
 | AI agent / workflow builder | 把搜尋、判讀、匯出、排程串成可重跑流程 | `unified_search`, `read_session`, `manage_pipeline` |
 
@@ -61,7 +61,7 @@ journey
 flowchart TB
   subgraph Discover[1. 發現研究]
     D1[Quick search<br/>unified_search]
-    D2[Structured query building<br/>parse_pico / generate_search_queries / analyze_search_query]
+    D2[Structured query building<br/>agent PICO handoff / generate_search_queries / analyze_search_query]
     D3[ICD to MeSH expansion<br/>convert_icd_mesh / auto-detect in unified_search]
   end
 
@@ -281,7 +281,7 @@ flowchart LR
 | 類別 | 工具數 | 代表工具 |
 | --- | --- | --- |
 | 搜尋工具 | 1 | `unified_search` |
-| 查詢智能 | 3 | `parse_pico`, `generate_search_queries`, `analyze_search_query` |
+- `parse_pico`, `generate_search_queries`, `analyze_search_query`: query intelligence; `parse_pico` validates agent-provided P/I/C/O and returns a runnable PICO pipeline.
 | 文章探索 | 5 | `fetch_article_details`, `find_related_articles`, `find_citing_articles` |
 | 引用驗證 | 1 | `verify_reference_list` |
 | 全文工具 | 2 | `get_fulltext`, `get_text_mined_terms` |
