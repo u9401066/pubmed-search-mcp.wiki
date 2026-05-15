@@ -7,6 +7,8 @@
 
 - [User Guide](User-Guide)
 - [使用者指南](User-Guide.zh-TW)
+- [Advanced Research Workflows](Advanced-Research-Workflows)
+- [進階研究工作流](Advanced-Research-Workflows.zh-TW)
 - [Tools Usage Guide](Tools-Usage-Guide)
 - [工具使用指南](Tools-Usage-Guide.zh-TW)
 - [Pipeline Tutorial](Pipeline-Tutorial)
