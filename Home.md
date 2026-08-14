@@ -22,6 +22,10 @@ interactive documentation site remains the preferred reading surface:
 - [Architecture](Architecture)
 - [Quick Reference](Quick-Reference)
 - [Source Contracts](Source-Contracts)
+- [Semantic Scholar Data Plane](Semantic-Scholar-Data-Plane)
+- [OpenAlex Search And Data Plane](OpenAlex-Search-And-Data-Plane)
+- [ClinicalKey AI Boundary](ClinicalKey-AI-Boundary)
+- [BioMCP Architecture Analysis](BioMCP-Architecture-Analysis)
 - [Troubleshooting](Troubleshooting)
 - [Deployment](Deployment)
 
