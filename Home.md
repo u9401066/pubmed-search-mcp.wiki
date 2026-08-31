@@ -19,6 +19,8 @@ interactive documentation site remains the preferred reading surface:
 
 - [Tools Usage Guide](Tools-Usage-Guide) / [工具使用指南](Tools-Usage-Guide.zh-TW)
 - [Pipeline Tutorial](Pipeline-Tutorial) / [Pipeline 教學](Pipeline-Tutorial.zh-TW)
+- [Unified Search Architecture](Unified-Search-Architecture) / [Unified Search 架構](Unified-Search-Architecture.zh-TW)
+- [Tool Quality Audit](Tool-Quality-Audit) / [工具品質稽核](Tool-Quality-Audit.zh-TW)
 - [Architecture](Architecture)
 - [Quick Reference](Quick-Reference)
 - [Source Contracts](Source-Contracts)

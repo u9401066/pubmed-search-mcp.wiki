@@ -18,6 +18,10 @@
 
 - [Developer Guide](Developer-Guide)
 - [開發者指南](Developer-Guide.zh-TW)
+- [Unified Search Architecture](Unified-Search-Architecture)
+- [Unified Search 架構](Unified-Search-Architecture.zh-TW)
+- [Tool Quality Audit](Tool-Quality-Audit)
+- [工具品質稽核](Tool-Quality-Audit.zh-TW)
 - [Architecture](Architecture)
 - [Source Contracts](Source-Contracts)
 - [Semantic Scholar Data Plane](Semantic-Scholar-Data-Plane)
