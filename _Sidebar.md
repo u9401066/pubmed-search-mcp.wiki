@@ -16,6 +16,7 @@
 
 ## Developers
 
+- [Publication and Citation](Publication)
 - [Developer Guide](Developer-Guide)
 - [開發者指南](Developer-Guide.zh-TW)
 - [Unified Search Architecture](Unified-Search-Architecture)

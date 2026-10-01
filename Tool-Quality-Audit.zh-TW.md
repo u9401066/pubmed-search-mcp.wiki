@@ -1,4 +1,4 @@
-<!-- Generated from docs/TOOL_QUALITY_AUDIT.zh-TW.md by scripts/build_github_wiki.py -->
+<!-- Generated from docs/research/TOOL_QUALITY_AUDIT.zh-TW.md by scripts/build_github_wiki.py -->
 <!-- Edit the canonical source doc, then regenerate this wiki page. -->
 
 # MCP 工具品質稽核

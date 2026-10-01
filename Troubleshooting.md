@@ -1,4 +1,4 @@
-<!-- Generated from docs/INTEGRATIONS.md by scripts/build_github_wiki.py -->
+<!-- Generated from docs/guides/INTEGRATIONS.md by scripts/build_github_wiki.py -->
 <!-- Edit the canonical source doc, then regenerate this wiki page. -->
 
 # Integrations & Operations Guide

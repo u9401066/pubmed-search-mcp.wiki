@@ -1,4 +1,4 @@
-<!-- Generated from docs/USER_GUIDE.md by scripts/build_github_wiki.py -->
+<!-- Generated from docs/guides/USER_GUIDE.md by scripts/build_github_wiki.py -->
 <!-- Edit the canonical source doc, then regenerate this wiki page. -->
 
 # PubMed Search MCP User Guide

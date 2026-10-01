@@ -1,4 +1,4 @@
-<!-- Generated from docs/RESEARCH_CHRONICLE_REFACTOR_SPEC.md by scripts/build_github_wiki.py -->
+<!-- Generated from docs/design/RESEARCH_CHRONICLE_REFACTOR_SPEC.md by scripts/build_github_wiki.py -->
 <!-- Edit the canonical source doc, then regenerate this wiki page. -->
 
 # Research Chronicle architecture and contract

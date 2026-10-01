@@ -1,4 +1,4 @@
-<!-- Generated from docs/BIOMCP_ARCHITECTURE_ANALYSIS.md by scripts/build_github_wiki.py -->
+<!-- Generated from docs/research/BIOMCP_ARCHITECTURE_ANALYSIS.md by scripts/build_github_wiki.py -->
 <!-- Edit the canonical source doc, then regenerate this wiki page. -->
 
 # BioMCP 架構分析與本專案採用決策

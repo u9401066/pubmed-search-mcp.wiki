@@ -1,4 +1,4 @@
-<!-- Generated from docs/CLINICALKEY_AI_INTEGRATION.md by scripts/build_github_wiki.py -->
+<!-- Generated from docs/providers/CLINICALKEY_AI_INTEGRATION.md by scripts/build_github_wiki.py -->
 <!-- Edit the canonical source doc, then regenerate this wiki page. -->
 
 # ClinicalKey AI：Licensed Evidence Data-plane Boundary

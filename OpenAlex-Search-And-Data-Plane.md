@@ -1,4 +1,4 @@
-<!-- Generated from docs/OPENALEX_API.md by scripts/build_github_wiki.py -->
+<!-- Generated from docs/providers/OPENALEX_API.md by scripts/build_github_wiki.py -->
 <!-- Edit the canonical source doc, then regenerate this wiki page. -->
 
 # OpenAlex：Capability-aware Search、Cursor 與 Snapshot

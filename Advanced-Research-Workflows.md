@@ -1,4 +1,4 @@
-<!-- Generated from docs/ADVANCED_RESEARCH_WORKFLOWS.md by scripts/build_github_wiki.py -->
+<!-- Generated from docs/guides/ADVANCED_RESEARCH_WORKFLOWS.md by scripts/build_github_wiki.py -->
 <!-- Edit the canonical source doc, then regenerate this wiki page. -->
 
 # Advanced Research Workflows

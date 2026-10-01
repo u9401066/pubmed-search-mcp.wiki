@@ -1,4 +1,4 @@
-<!-- Generated from docs/ACADEMIC_RETRIEVAL_BENCHMARKS.md by scripts/build_github_wiki.py -->
+<!-- Generated from docs/research/ACADEMIC_RETRIEVAL_BENCHMARKS.md by scripts/build_github_wiki.py -->
 <!-- Edit the canonical source doc, then regenerate this wiki page. -->
 
 # Academic retrieval benchmarks 與 PubMed Search MCP 改進紀錄

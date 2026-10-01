@@ -1,4 +1,4 @@
-<!-- Generated from docs/PIPELINE_MODE_TUTORIAL.md by scripts/build_github_wiki.py -->
+<!-- Generated from docs/guides/PIPELINE_MODE_TUTORIAL.md by scripts/build_github_wiki.py -->
 <!-- Edit the canonical source doc, then regenerate this wiki page. -->
 
 # Pipeline Mode Tutorial

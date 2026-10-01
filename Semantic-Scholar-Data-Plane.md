@@ -1,4 +1,4 @@
-<!-- Generated from docs/SEMANTIC_SCHOLAR_API.md by scripts/build_github_wiki.py -->
+<!-- Generated from docs/providers/SEMANTIC_SCHOLAR_API.md by scripts/build_github_wiki.py -->
 <!-- Edit the canonical source doc, then regenerate this wiki page. -->
 
 # Semantic Scholar：Live Search 與 Dataset Data Plane

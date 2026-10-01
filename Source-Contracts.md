@@ -1,4 +1,4 @@
-<!-- Generated from docs/SOURCE_CONTRACTS.md by scripts/build_github_wiki.py -->
+<!-- Generated from docs/architecture/SOURCE_CONTRACTS.md by scripts/build_github_wiki.py -->
 <!-- Edit the canonical source doc, then regenerate this wiki page. -->
 
 # Source Contracts

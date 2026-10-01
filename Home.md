@@ -17,6 +17,7 @@ interactive documentation site remains the preferred reading surface:
 
 ## Reference Pages
 
+- [Publication and Citation](Publication): manuscript, evidence, bibliography and proposed evaluation
 - [Tools Usage Guide](Tools-Usage-Guide) / [工具使用指南](Tools-Usage-Guide.zh-TW)
 - [Pipeline Tutorial](Pipeline-Tutorial) / [Pipeline 教學](Pipeline-Tutorial.zh-TW)
 - [Unified Search Architecture](Unified-Search-Architecture) / [Unified Search 架構](Unified-Search-Architecture.zh-TW)

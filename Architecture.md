@@ -712,7 +712,7 @@ flowchart LR
 ## 相關文件
 
 - [DEPLOYMENT.md](Deployment): 實際部署與啟動方式
-- [docs/INTEGRATIONS.md](Troubleshooting): 各 MCP client 設定
-- [docs/REPO_SEPARATION_PRINCIPLES.md](https://github.com/u9401066/pubmed-search-mcp/blob/master/docs/REPO_SEPARATION_PRINCIPLES.md): structural / semantic、policy / runtime、tool / service 的 repo 級分離原則
-- [docs/PIPELINE_PERSISTENCE_DESIGN.md](https://github.com/u9401066/pubmed-search-mcp/blob/master/docs/PIPELINE_PERSISTENCE_DESIGN.md): pipeline 詳細設計與未完成部分
+- [docs/guides/INTEGRATIONS.md](Troubleshooting): 各 MCP client 設定
+- [docs/development/REPO_SEPARATION_PRINCIPLES.md](https://github.com/u9401066/pubmed-search-mcp/blob/master/docs/development/REPO_SEPARATION_PRINCIPLES.md): structural / semantic、policy / runtime、tool / service 的 repo 級分離原則
+- [docs/archive/design/PIPELINE_PERSISTENCE_DESIGN.md](https://github.com/u9401066/pubmed-search-mcp/blob/master/docs/archive/design/PIPELINE_PERSISTENCE_DESIGN.md): pipeline 詳細設計與未完成部分
 - [src/pubmed_search/presentation/mcp_server/TOOLS_INDEX.md](Quick-Reference): 工具索引

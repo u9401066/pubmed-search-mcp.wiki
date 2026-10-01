@@ -1,4 +1,4 @@
-<!-- Generated from docs/REPOSITORY_RELIABILITY_AUDIT.md by scripts/build_github_wiki.py -->
+<!-- Generated from docs/research/REPOSITORY_RELIABILITY_AUDIT.md by scripts/build_github_wiki.py -->
 <!-- Edit the canonical source doc, then regenerate this wiki page. -->
 
 # Repository 改進與驗證紀錄

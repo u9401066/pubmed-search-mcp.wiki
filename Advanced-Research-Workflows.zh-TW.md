@@ -1,4 +1,4 @@
-<!-- Generated from docs/ADVANCED_RESEARCH_WORKFLOWS.zh-TW.md by scripts/build_github_wiki.py -->
+<!-- Generated from docs/guides/ADVANCED_RESEARCH_WORKFLOWS.zh-TW.md by scripts/build_github_wiki.py -->
 <!-- Edit the canonical source doc, then regenerate this wiki page. -->
 
 # 進階研究工作流
