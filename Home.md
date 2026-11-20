@@ -8,6 +8,7 @@ interactive documentation site remains the preferred reading surface:
 
 ## Start Here
 
+- [Team preview capability inventory](Documentation-Map#capability-inventory)
 - [User Guide](User-Guide): practical workflows for search, PICO, full text, exports, local notes, and pipelines
 - [使用者指南](User-Guide.zh-TW): 繁體中文使用者工作流
 - [Advanced Research Workflows](Advanced-Research-Workflows): research timeline/chronicle, Open-i image search, uploaded-image handoff, and persistent query memory

@@ -1,6 +1,7 @@
 # PubMed Search MCP
 
 - [Home](Home)
+- [Capabilities and evidence](Documentation-Map#capability-inventory)
 - [Docs Site](https://u9401066.github.io/pubmed-search-mcp/)
 
 ## Users
